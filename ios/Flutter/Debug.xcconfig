@@ -1,0 +1,8 @@
+#include "Generated.xcconfig"
+
+// Xcode 16/26 explicit modules choke on UnityFramework's module map (it
+// references a UnityFramework-Swift.h Unity never emits). Fall back to
+// implicit modules so the archive can build the embedded framework. See the
+// same settings applied to the Unity project by scripts/patch_unity_framework.rb.
+SWIFT_ENABLE_EXPLICIT_MODULES = NO
+CLANG_ENABLE_EXPLICIT_MODULES = NO

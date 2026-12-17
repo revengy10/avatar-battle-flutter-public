@@ -1,0 +1,8 @@
+Forest Tilemap / Rising Spire
+Publisher: Vomdrache. Original artist: ZeroPachame.
+Source: https://opengameart.org/content/forest-tilemap
+Original file: tileset_plains_070419_zp.png
+License: CC0 1.0 Universal
+https://creativecommons.org/publicdomain/zero/1.0/
+Downloaded 2026-10-14. Original atlas retained without modification.
+Atlas regions are selected at runtime for deterministic terrain decoration.

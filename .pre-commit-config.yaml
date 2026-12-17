@@ -1,0 +1,33 @@
+repos:
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v4.6.0
+    hooks:
+      - id: end-of-file-fixer
+        exclude: '\.(png|jpg|jpeg|gif|ico|svg|bin|woff|woff2|ttf|eot|webp)$'
+      # We might want to use lfs or remove the json files to enable these
+      # - id: check-added-large-files
+      - id: trailing-whitespace
+        exclude: '\.(png|jpg|jpeg|gif|ico|svg|bin|woff|woff2|ttf|eot|webp)$'
+
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: v0.5.4
+    hooks:
+      # Run the linter.
+      - id: ruff
+        args: [ --fix ]
+      # Run the formatter.
+      - id: ruff-format
+
+  - repo: local
+    hooks:
+      - id: dart-format
+        name: dart format
+        entry: dart format lib test
+        pass_filenames: false
+        language: system
+
+      - id: flutter-analyze
+        name: flutter analyze
+        entry: flutter analyze lib test
+        pass_filenames: false
+        language: system
